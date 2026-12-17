@@ -43,13 +43,13 @@ export function Hero() {
         <h1 className={styles.title}>Nicolás Correa</h1>
         <p className={styles.subtitle}>
           {locale === "en"
-            ? "DevOps & Platform Engineering · Full Stack Software Developer"
-            : "DevOps & Platform Engineering · Desarrollador de Software Full-stack"}
+            ? "Information Systems Engineer · Backend & Infrastructure"
+            : "Ingeniero en Sistemas · Backend e infraestructura"}
         </p>
         <p className={styles.intro}>
           <T
-            es="Automatizo el camino del código a producción y mantengo la infraestructura que lo sostiene: CI/CD, contenedores rootless y backups con restore probado."
-            en="I automate the path from code to production and run the infrastructure behind it: CI/CD, rootless containers, and backups with tested restores."
+            es="Desarrollo servicios e integraciones, y automatizo infraestructura con contenedores, CI/CD y backups. Me interesa construir herramientas que faciliten el trabajo de otros equipos."
+            en="I develop services and integrations, and automate infrastructure with containers, CI/CD, and backups. I am interested in building tools that help other teams work."
           />
         </p>
         <div className={styles.actions}>

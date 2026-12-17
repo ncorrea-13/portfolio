@@ -55,7 +55,7 @@ export const education = [
       en: "Systems Engineering",
     },
     org: "UTN Facultad Regional Mendoza",
-    period: { es: "2022 - Presente", en: "2022 - Present" },
+    period: { es: "2022 - 2026", en: "2022 - 2026" },
   },
   {
     title: {

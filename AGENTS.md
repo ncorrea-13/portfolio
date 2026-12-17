@@ -56,7 +56,7 @@ There is no test runner (there is no business logic to test - it is content + pr
 │   ├── experience.ts          # Work experience and education, {es,en} per text
 │   ├── now.ts                 # The Work / Studying / Homelab strip on the home
 │   └── skills.ts              # Technical stack shown on the home
-├── public/                    # Portfolio assets (cv.pdf and foto.jpg are gitignored)
+├── public/                    # Portfolio assets
 ├── servidor/
 │   ├── index.html, style.css  # Technical documentation page, no build
 │   └── diagrama-arquitectura-claro.svg, diagrama-arquitectura-oscuro.svg
@@ -124,7 +124,6 @@ On every push to `main`/`dev` and on every PR: `pnpm install --frozen-lockfile` 
 
 - Do not turn `servidor/` into Next.js/React or add a build to it - it is a single page with minimal state (theme + fetch to the Status API), already solved in vanilla JS.
 - Do not use Server Actions/API routes in the portfolio - it breaks `output: "export"`.
-- Do not commit `public/cv.pdf` or `public/foto.jpg` (gitignored on purpose, they are personal files).
 - Do not bring the `homelab-status` API code into this repo - it lives separately, and this repo only consumes it through `fetch` to `/api/status`.
 - Do not add an external i18n library for the ES/EN toggle - the own Context (`LocaleProvider` + `T`) already covers the scope of 3 routes with fixed text.
 - Do not assume this repo has access to the real homeserver config (Tailscale/Funnel/Cloudflare Tunnel, compose files) - it lives in github.com/ncorrea-13/homeserver.

@@ -5,9 +5,9 @@ export const SITE_URL = "https://ncorrea.com.ar";
 export const routes = [
   {
     path: "/",
-    title: "Nicolás Correa · DevOps & Full Stack",
+    title: "Nicolás Correa · Backend & Infrastructure",
     description:
-      "DevOps & Platform Engineering · Full Stack Software Developer. Portfolio, proyectos y homeserver / projects and self-hosted homeserver.",
+      "Ingeniería en Sistemas, backend e infraestructura. Portfolio, proyectos y homeserver / Information Systems Engineering, backend, infrastructure and projects.",
   },
   {
     path: "/sobre-mi",

@@ -23,14 +23,20 @@ export default function SobreMi() {
           <div className={styles.flow}>
             <p>
               <T
-                es="Soy estudiante avanzado de Ingeniería en Sistemas de Información en la Universidad Tecnológica Nacional, Facultad Regional Mendoza, con 37 de 42 materias aprobadas. Trabajo como desarrollador de software en Rendel. Vengo del desarrollo de software, pero trabajar en Linux me terminó llevando a infraestructura y ciberseguridad."
-                en="I am an advanced Systems Engineering student at Universidad Tecnológica Nacional, Facultad Regional Mendoza, with 37 of 42 subjects passed. I work as a software developer at Rendel. I come from software development, but working in Linux pulled me into infrastructure and cybersecurity."
+                es="Soy ingeniero en Sistemas de Información, egresado de la UTN Facultad Regional Mendoza. En Rendel desarrollo aplicaciones web e integraciones con Python, React y Go, y participo en proyectos de IA aplicada a logística."
+                en="I am an Information Systems Engineer, graduated from UTN Facultad Regional Mendoza. At Rendel, I develop web applications and integrations with Python, React, and Go, and contribute to projects applying AI to logistics."
               />
             </p>
             <p>
               <T
-                es="Mantengo un homeserver con más de 10 servicios que uso todos los días, como Vaultwarden e Immich."
-                en="I run a homeserver with more than 10 services I use every day, such as Vaultwarden and Immich."
+                es="Administro un homelab con servicios que uso todos los días, como Vaultwarden e Immich. Ahí trabajo con contenedores, despliegues, monitoreo y backups, mientras profundizo en infraestructura y seguridad."
+                en="I run a homelab with services I use every day, such as Vaultwarden and Immich. I work with containers, deployments, monitoring, and backups while learning more about infrastructure and security."
+              />
+            </p>
+            <p>
+              <T
+                es="Me interesa Platform Engineering: construir infraestructura y herramientas que ayuden a otros equipos a desarrollar y operar software."
+                en="I am interested in Platform Engineering: building infrastructure and tools that help other teams develop and operate software."
               />
             </p>
           </div>
