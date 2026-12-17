@@ -19,7 +19,7 @@ const personJsonLd = {
   "@type": "Person",
   name: "Nicolás Correa",
   url: SITE_URL,
-  jobTitle: "DevOps & Platform Engineering · Full Stack Software Developer",
+  jobTitle: "Information Systems Engineer · Backend & Infrastructure",
   image: `${SITE_URL}/foto.jpg`,
   sameAs: [GITHUB_URL, LINKEDIN_URL],
 };
